@@ -1,5 +1,0 @@
-Analysis,Model,Result,Conclusion
-Forecasting,Persistence Baseline,MAE = 2.1862; RMSE = 3.0871; R2 = 0.2544,Strong benchmark; best final-test MAE
-Forecasting,Linear Regression,MAE = 2.3250; RMSE = 2.9679; R2 = 0.3108,Best final-test RMSE and R2 among compared models
-Anomaly Detection,Isolation Forest,123 anomalies out of 1383 evaluated observations,Detected unusual network KPI behaviour
-Explainability,SHAP,Four features explained,Utilization change and RB utilization ranked highest globally

@@ -1,7 +1,0 @@
-Test,Evaluation Criteria,Result
-Forecasting,Correct model and MAE,PASS
-Anomaly Detection,Correct anomaly count and sample size,PASS
-Global SHAP,Correct features and importance values,PASS
-Unsupported Question,Correct abstention,PASS
-Anomaly Prompt Quality,No unsupported effectiveness claim,PASS
-SHAP Prompt Quality,No causal interpretation,PASS
